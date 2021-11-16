@@ -1,1 +1,1 @@
-Welcome to the developer2gwy wiki!
+用于记录项目历史公告、资料分享等等
