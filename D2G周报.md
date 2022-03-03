@@ -4,18 +4,18 @@
 
 这次将更新如下内容：
 
-README
+* README
 
-更新“体制备考快速开始”、“体制生活深入了解”两个快速入手栏
-新增“D2G项目”快速开始
-日常维护更新
-更新文章
+  * 更新“体制备考快速开始”、“体制生活深入了解”两个快速入手栏
+  * 新增“D2G项目”快速开始
+  * 日常维护更新
+* 更新文章
+  * [申论应试模块清单](https://github.com/miss-mumu/developer2gwy/blob/main/doc/%E7%94%B3%E8%AE%BA%E7%9F%A5%E8%AF%86%E6%A8%A1%E5%9D%97%E6%B8%85%E5%8D%95.md)
 
-申论应试模块清单
-更新issuse
+* 更新issuse
 
-国外学历学位，能不能报考
-能不能先上岸，再考心仪岗位
+  * [国外学历学位，能不能报考](https://github.com/miss-mumu/developer2gwy/issues/18)
+  * [能不能先上岸，再考心仪岗位](https://github.com/miss-mumu/developer2gwy/issues/19)
 
 
 ---
