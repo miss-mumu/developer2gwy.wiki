@@ -1,3 +1,28 @@
+2022年3月第一周
+
+上周，有3位朋友添加我们的微信，咨询即将到来的全国省考联考的报名、准备等问题。并没有什么具有代表性的新问题，都能在issuse 上找到对应的文章。
+
+在此，我们建议：想要进入体制内的新手朋友，首先请点击查看 quick start以及issues，让自己对公考有个大致的印象，如果自己的问题并没有解答，请[联系我们](https://github.com/miss-mumu/developer2gwy/wiki/%E8%81%94%E7%B3%BB%E6%88%91%E4%BB%AC)。我们会在线及时解答。
+
+这次将更新如下内容：
+
+* README
+
+  * quick start ：新增WiKi、联系我们、正文目录
+  * 日常维护更新
+
+* 更新文章
+
+  * [公考概述、思想建设以及物质准备](https://github.com/miss-mumu/developer2gwy/blob/main/doc/%E5%85%AC%E8%80%83%E6%A6%82%E8%BF%B0%E3%80%81%E6%80%9D%E6%83%B3%E5%BB%BA%E8%AE%BE%E4%BB%A5%E5%8F%8A%E7%89%A9%E8%B4%A8%E5%87%86%E5%A4%87.md)
+  * [招考岗位解读](https://github.com/miss-mumu/developer2gwy/blob/main/doc/%E6%8B%9B%E8%80%83%E5%B2%97%E4%BD%8D%E8%A7%A3%E8%AF%BB.md)
+  * [忘记打准考证、准考证掉了、忘带了，怎么办](https://github.com/miss-mumu/developer2gwy/blob/main/doc/question/%E5%BF%98%E8%AE%B0%E6%89%93%E5%87%86%E8%80%83%E8%AF%81%E3%80%81%E5%87%86%E8%80%83%E8%AF%81%E6%8E%89%E4%BA%86%E3%80%81%E5%BF%98%E5%B8%A6%E4%BA%86%EF%BC%8C%E6%80%8E%E4%B9%88%E5%8A%9E.md)
+
+* 更新issues
+
+  * [是否需要建立一个微信交流群](https://github.com/miss-mumu/developer2gwy/issues/20)
+
+---
+
 2022年2月第四周
 
 上周，我们恢复了正常更新，这期间，又有7位朋友添加我们的微信，咨询公考、体制相关的问题。我们抽取有代表性的问题，发布在issues 上。
