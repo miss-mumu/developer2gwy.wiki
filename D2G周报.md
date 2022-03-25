@@ -1,3 +1,40 @@
+2022年3月第三周
+
+上周，有3位朋友添加我们的微信，但我们并没有交流，我们也没有主动打扰。我们只默默的存在联系人列表当中，一旦有所需要，联系我们，定会伸出援手，就像分别多年的好友，一旦想起，还在那儿，没走远
+
+全国省考联考，多个省份都因为疫情延后了，还没有延后的省份，大概率都会陆续放出考试延期通告。这对大家来说，有利有弊。利，有更多的时间准备。弊，心态的比拼开始了，谁要是能几年如一日，依旧保持不错的备考状态，谁就能笑到最后。因此，大家不要放松，请继续努力，不差这一个、两个月的时间。
+
+上周，我们没收到问题反馈。
+
+但是我们回顾项目的发展，发现有很多的不足。尤其是，我们没有及时推送各种课程资料的渠道，让每个关注项目的朋友想要啥，就能及时的找到啥。而且，最新最全的课程资料，受吴凡的控制，且他也在备考，并不方便时常向他索取。
+
+因此，后续，我们会做重大的更新，寻找一种方便高效的渠道，向大家，及时的分享最新、最全、最好的学习资料。
+
+这次将更新如下内容：
+
+* README
+
+  * 日常维护更新
+* 更新文章
+
+  * [工作环境概述](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E5%B7%A5%E4%BD%9C%E7%8E%AF%E5%A2%83.md)
+  * [工作内容概述](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E5%B7%A5%E4%BD%9C%E5%86%85%E5%AE%B9.md)
+  * [晋升、职务、职级概述](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E6%99%8B%E5%8D%87%E8%B7%AF%E5%BE%84.md)
+  * [人际关系概述](https://github.com/miss-mumu/developer2gwy/blob/main/doc/nav/%E4%BA%BA%E9%99%85%E5%85%B3%E7%B3%BB.md)
+  * [体制对普通女孩是真的不错-访谈概述](https://github.com/miss-mumu/developer2gwy/blob/main/doc/%E4%BD%93%E5%88%B6%E5%AF%B9%E6%99%AE%E9%80%9A%E5%A5%B3%E5%AD%A9%E6%98%AF%E7%9C%9F%E7%9A%84%E4%B8%8D%E9%94%99.md)
+* 更新报考问题
+  * [能不能先上岸，再考心仪岗位](https://github.com/miss-mumu/developer2gwy/issues/19)
+  * [国外学历学位，能不能报考](https://github.com/miss-mumu/developer2gwy/issues/18)
+  * [怎么选择合适的岗位？怎么避免进去以后996？现在公务员也是很卷吗？](https://github.com/miss-mumu/developer2gwy/issues/17)
+  * [公考是选择上岸难度较小的乡镇？还是继续考自己心仪的岗位？](https://github.com/miss-mumu/developer2gwy/issues/15)
+  * [是一毕业就进体制内，还是先工作？](https://github.com/miss-mumu/developer2gwy/issues/10)
+  * [在职人员，怎么平衡工作与备考？](https://github.com/miss-mumu/developer2gwy/issues/9)  
+* 行测的最佳实践、注意事项
+  * [常识怎么准备好？](https://github.com/miss-mumu/developer2gwy/issues/14)
+  * [行测碰到瓶颈（卡在 65 分左右、某一模块迟迟得不到提高），怎么办？](https://github.com/miss-mumu/developer2gwy/issues/13)
+
+---
+
 2022年3月第二周
 
 上周，只有2位朋友添加我们的微信，虽然添加人数少，但我们很开心，临近省考联考，看来大家都在认真备考。
