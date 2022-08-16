@@ -1,10 +1,1 @@
-wiki 主要用于记录项目历史公告、周报、各项原则框架、资料分享等等
-## 目录
-- [公告](https://github.com/miss-mumu/developer2gwy/wiki/%E5%85%AC%E5%91%8A)
-- [周报](https://github.com/miss-mumu/developer2gwy/wiki/D2G%E5%91%A8%E6%8A%A5)
-- [分享培训机构课程列表（测试阶段）](https://github.com/miss-mumu/developer2gwy/wiki/%E5%88%86%E4%BA%AB%E5%9F%B9%E8%AE%AD%E6%9C%BA%E6%9E%84%E8%AF%BE%E7%A8%8B%E5%88%97%E8%A1%A8%EF%BC%88%E6%B5%8B%E8%AF%95%E9%98%B6%E6%AE%B5%EF%BC%89)
-- [各地薪资福利待遇分享（测试）](https://github.com/miss-mumu/developer2gwy/wiki/%E5%90%84%E5%9C%B0%E8%96%AA%E8%B5%84%E7%A6%8F%E5%88%A9%E5%BE%85%E9%81%87%E5%88%86%E4%BA%AB%EF%BC%88%E6%B5%8B%E8%AF%95%EF%BC%89)
-- [备考必备网站及应用](https://github.com/miss-mumu/developer2gwy/wiki/%E5%A4%87%E8%80%83%E5%BF%85%E5%A4%87%E7%BD%91%E7%AB%99%E5%8F%8A%E5%BA%94%E7%94%A8)
-- [捐赠规则](https://github.com/miss-mumu/developer2gwy/wiki/%E6%8D%90%E8%B5%A0%E8%A7%84%E5%88%99)
-- [资料分享列表](https://github.com/miss-mumu/developer2gwy/wiki/%E8%B5%84%E6%96%99%E5%88%86%E4%BA%AB%E5%88%97%E8%A1%A8)
-- [隐私保护](https://github.com/miss-mumu/developer2gwy/wiki/%E9%9A%90%E7%A7%81%E4%BF%9D%E6%8A%A4)
+## wiki 主要用于记录项目资料等，具体请点击页面右边目录——》
